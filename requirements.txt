@@ -1,0 +1,4 @@
+boto3
+urllib3
+opentelemetry-api
+opentelemetry-sdk
